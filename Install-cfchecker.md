@@ -6,7 +6,7 @@ pip install https://pypi.python.org/packages/source/c/cfchecker/cfchecker-2.0.3.
 echo '#!/usr/bin/env sh' > $HOME/bin/cfchecker
 echo "cfchecks -s $HOME/IOOS/iris/etc/cf-standard-name-table.xml \
                -a $HOME/IOOS/iris/etc/area-type-table.xml \
-               -u /usr/share/doc/udunits/udunits2.xml \$1" >> $HOME/bin/cfchecker
+               -u $HOME/anaconda/envs/ioos/share/udunits/udunits2.xml \$1" >> $HOME/bin/cfchecker
 
 cfchecker ncfile.nc
 ```

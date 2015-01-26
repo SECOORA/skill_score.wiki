@@ -17,10 +17,11 @@ conda update --yes conda
 ```
 
 ## Add channels
+```bash
 conda config --set show_channel_urls True
 conda config --add channels rsignell
 conda config --add channels ocefpaf
-
+```
 
 ## Create a virtual env
 (Download [req.txt](https://github.com/ioos/secoora/blob/master/req.txt))

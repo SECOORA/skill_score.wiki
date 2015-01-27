@@ -38,13 +38,13 @@ conda create --yes -n $venv_name --file req.txt python=2.7
 source activate $venv_name
 ```
 
-If miniconda is not your main python consider creating an alias to add miniconda to the path and load the virtual environment:
+In case miniconda is not your main python, create an alias to add miniconda to the path and load the virtual environment with the command below.
 
 ```bash
 export PATH=/$HOME/miniconda/bin:$PATH && source activate SECOORA
 ```
 
-## Exit the virtual environmet
+## Exiting the virtual environment
 ```bash
 source deactivate
 ```

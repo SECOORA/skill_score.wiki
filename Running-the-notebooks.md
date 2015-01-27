@@ -30,14 +30,15 @@ conda config --add channels ocefpaf
 ```
 
 ## Creating a virtual environments
-(Download [req.txt](https://github.com/ioos/secoora/blob/master/req.txt))
+Download [req.txt](https://github.com/ioos/secoora/blob/master/req.txt) and
+
 ```bash
-venv=SECOORA
-conda create --yes -n $venv --file req.txt python=2.7
-source activate $venv
+venv_name=SECOORA
+conda create --yes -n $venv_name --file req.txt python=2.7
+source activate $venv_name
 ```
 
-or re-adding miniconda to the path
+If miniconda is not your main python consider creating an alias to add miniconda to the path and load the virtual environment:
 
 ```bash
 export PATH=/$HOME/miniconda/bin:$PATH && source activate SECOORA

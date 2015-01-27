@@ -29,7 +29,7 @@ conda config --add channels rsignell
 conda config --add channels ocefpaf
 ```
 
-## Create a virtual env
+## Creating a virtual environments
 (Download [req.txt](https://github.com/ioos/secoora/blob/master/req.txt))
 ```bash
 venv=SECOORA

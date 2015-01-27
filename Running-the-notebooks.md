@@ -1,4 +1,4 @@
-# Install miniconda
+# Installing miniconda
 
 ## Download the latest version
 
@@ -8,13 +8,16 @@ wget $url -O miniconda.sh
 chmod +x miniconda.sh
 ```
 
-## Install, add Miniconda to path and update
+## Install, add to path and update
 
 ```bash
 ./miniconda.sh -b
 export PATH=/$HOME/miniconda/bin:$PATH
 conda update --yes conda
 ```
+
+If miniconda will be your main python you should consider adding the line
+`export PATH=/$HOME/miniconda/bin:$PATH` to your `.bashrc` or similar.
 
 ## Add channels
 ```bash

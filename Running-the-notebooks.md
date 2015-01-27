@@ -17,7 +17,10 @@ conda update --yes conda
 ```
 
 If miniconda will be your main python you should consider adding the line
-`export PATH=/$HOME/miniconda/bin:$PATH` to your `.bashrc` or similar.
+
+`export PATH=/$HOME/miniconda/bin:$PATH`
+
+ to your `.bashrc` or similar.
 
 ## Add channels
 ```bash

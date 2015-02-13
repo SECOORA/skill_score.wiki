@@ -30,9 +30,8 @@ conda config --add channels ocefpaf -f
 ```
 
 ## Creating a virtual environments
-Download [req.txt](https://github.com/ioos/secoora/blob/master/req.txt) and
-
 ```bash
+wget https://raw.githubusercontent.com/ioos/secoora/master/req.txt
 venv_name=SECOORA
 conda create --yes -n $venv_name --file req.txt python=2.7
 source activate $venv_name

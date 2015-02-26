@@ -46,3 +46,8 @@ export PATH=/$HOME/miniconda/bin:$PATH && source activate SECOORA
 ```bash
 source deactivate
 ```
+
+## Deleting the virtual environment
+```bash
+conda remove --all -n SECOORA
+```

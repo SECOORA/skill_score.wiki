@@ -25,8 +25,7 @@ If miniconda will be your main python you should consider adding the line
 ## Adding channels
 ```bash
 conda config --set show_channel_urls True
-conda config --add channels rsignell -f
-conda config --add channels ocefpaf -f
+conda config --add channels ioos -f
 ```
 
 ## Creating a virtual environments
